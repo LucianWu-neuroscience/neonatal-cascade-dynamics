@@ -1,0 +1,91 @@
+index,Diversity,ROI,RSN
+0,0.7377850010932354,1 Precentral_L,Primary Sensorimotor
+1,0.77889352801037,2 Precentral_R,Primary Sensorimotor
+2,0.7810026551451178,3 Frontal_Sup_L,Motor Association
+3,0.797788575309759,4 Frontal_Sup_R,Motor Association
+4,0.767288783769507,5 Frontal_Sup_Orb_L,Fronto-Parietal Control
+5,0.7713480062126203,6 Frontal_Sup_Orb_R,Fronto-Parietal Control
+6,0.7445873337121217,7 Frontal_Mid_L,Motor Association
+7,0.777560194615593,8 Frontal_Mid_R,Fronto-Parietal Control
+8,0.7693650780634318,9 Frontal_Mid_Orb_L,Motor Association
+9,0.7756181103339668,10 Frontal_Mid_Orb_R,Motor Association
+10,0.7589599032940219,11 Frontal_Inf_Oper_L,Motor Association
+11,0.796344892698559,12 Frontal_Inf_Oper_R,Motor Association
+12,0.7636764818340406,13 Frontal_Inf_Tri_L,Motor Association
+13,0.7974080197202963,14 Frontal_Inf_Tri_R,Motor Association
+14,0.7719789208682105,15 Frontal_Inf_Orb_L,Motor Association
+15,0.7852608089766877,16 Frontal_Inf_Orb_R,Motor Association
+16,0.7025776431690205,17 Rolandic_Oper_L,Primary Sensorimotor
+17,0.7254807079128917,18 Rolandic_Oper_R,Primary Sensorimotor
+18,0.7894632179443393,19 Supp_Motor_Area_L,Motor Association
+19,0.7950483684988294,20 Supp_Motor_Area_R,Motor Association
+20,0.7695554420162607,21 Olfactory_L,Fronto-Parietal Control
+21,0.7763362869852789,22 Olfactory_R,Fronto-Parietal Control
+22,0.7825092927127222,23 Frontal_Sup_Medial_L,Fronto-Parietal Control
+23,0.791001023200828,24 Frontal_Sup_Medial_R,Fronto-Parietal Control
+24,0.7907700020909569,25 Frontal_Med_Orb_L,Fronto-Parietal Control
+25,0.8009687628609061,26 Frontal_Med_Orb_R,Fronto-Parietal Control
+26,0.7613100100941517,27 Rectus_L,Fronto-Parietal Control
+27,0.7804856271307096,28 Rectus_R,Fronto-Parietal Control
+28,0.7494994312714518,29 Insula_L,Motor Association
+29,0.7710203842042959,30 Insula_R,Motor Association
+30,0.757337741727068,31 Cingulum_Ant_L,Fronto-Parietal Control
+31,0.7640227606205223,32 Cingulum_Ant_R,Fronto-Parietal Control
+32,0.7883660953981948,33 Cingulum_Mid_L,Dorsal Attention
+33,0.7887216737555112,34 Cingulum_Mid_R,Dorsal Attention
+34,0.773228092278372,35 Cingulum_Post_L,Dorsal Attention
+35,0.7911630255411676,36 Cingulum_Post_R,Dorsal Attention
+36,0.7485285133335218,37 Hippocampus_L,Subcortical-Limbic
+37,0.7748822589724391,38 Hippocampus_R,Subcortical-Limbic
+38,0.7796956663666109,39 ParaHippocampal_L,Subcortical-Limbic
+39,0.7833979526257124,40 ParaHippocampal_R,Subcortical-Limbic
+40,0.7616596065148499,41 Amygdala_L,Subcortical-Limbic
+41,0.7821043610398495,42 Amygdala_R,Subcortical-Limbic
+42,0.7792279290308034,43 Calcarine_L,Visual
+43,0.7889357243569474,44 Calcarine_R,Visual
+44,0.7765158282952008,45 Cuneus_L,Visual
+45,0.7907850179458591,46 Cuneus_R,Visual
+46,0.7848816208529394,47 Lingual_L,Visual
+47,0.7690157773839089,48 Lingual_R,Visual
+48,0.7831244294179263,49 Occipital_Sup_L,Visual
+49,0.7904294527832258,50 Occipital_Sup_R,Visual
+50,0.7692356320480438,51 Occipital_Mid_L,Visual
+51,0.788241886664244,52 Occipital_Mid_R,Visual
+52,0.7624722906379406,53 Occipital_Inf_L,Visual
+53,0.7667542904602337,54 Occipital_Inf_R,Visual
+54,0.7891926586270092,55 Fusiform_L,Visual
+55,0.7837958298536787,56 Fusiform_R,Visual
+56,0.7427120771449915,57 Postcentral_L,Primary Sensorimotor
+57,0.7743729762871159,58 Postcentral_R,Primary Sensorimotor
+58,0.7886332098573848,59 Parietal_Sup_L,Dorsal Attention
+59,0.7810234052237035,60 Parietal_Sup_R,Dorsal Attention
+60,0.6913499037142224,61 Parietal_Inf_L,Primary Sensorimotor
+61,0.6512390113833834,62 Parietal_Inf_R,Primary Sensorimotor
+62,0.7070718386559315,63 SupraMarginal_L,Primary Sensorimotor
+63,0.7416122509875703,64 SupraMarginal_R,Primary Sensorimotor
+64,0.6827813047824987,65 Angular_L,Visual
+65,0.7421357063678242,66 Angular_R,Fronto-Parietal Control
+66,0.7992707045933805,67 Precuneus_L,Visual
+67,0.7993755028044257,68 Precuneus_R,Dorsal Attention
+68,0.7772964730656583,69 Paracentral_Lobule_L,Primary Sensorimotor
+69,0.793981221911459,70 Paracentral_Lobule_R,Primary Sensorimotor
+70,0.7596183605564315,71 Caudate_L,Subcortical-Limbic
+71,0.772852052371692,72 Caudate_R,Subcortical-Limbic
+72,0.7668698314017559,73 Putamen_L,Subcortical-Limbic
+73,0.7669101841667011,74 Putamen_R,Subcortical-Limbic
+74,0.7129667355760767,75 Pallidum_L,Subcortical-Limbic
+75,0.751230880889034,76 Pallidum_R,Subcortical-Limbic
+76,0.7631712749613261,77 Thalamus_L,Subcortical-Limbic
+77,0.7703550248295572,78 Thalamus_R,Subcortical-Limbic
+78,0.5082958933307361,79 Heschl_L,Fronto-Parietal Control
+79,0.4359154394957427,80 Heschl_R,Fronto-Parietal Control
+80,0.7327038088949748,81 Temporal_Sup_L,Auditory
+81,0.7394295208288194,82 Temporal_Sup_R,Auditory
+82,0.7724910918853551,83 Temporal_Pole_Sup_L,Auditory
+83,0.771243329815842,84 Temporal_Pole_Sup_R,Auditory
+84,0.7362815166863537,85 Temporal_Mid_L,Auditory
+85,0.7206834329586244,86 Temporal_Mid_R,Auditory
+86,0.7419543975954143,87 Temporal_Pole_Mid_L,Auditory
+87,0.7363139823181235,88 Temporal_Pole_Mid_R,Auditory
+88,0.7413717062140903,89 Temporal_Inf_L,Auditory
+89,0.7668057216764197,90 Temporal_Inf_R,Visual
