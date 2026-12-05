@@ -1,0 +1,451 @@
+﻿metric,region,t_preterm_minus_term,shown_in_revised_map
+In-adoption time,Precentral_L,0.898337,False
+In-adoption time,Precentral_R,3.52035,False
+In-adoption time,Frontal_Sup_L,-0.446209,False
+In-adoption time,Frontal_Sup_R,1.1941,False
+In-adoption time,Frontal_Sup_Orb_L,1.06129,False
+In-adoption time,Frontal_Sup_Orb_R,1.97688,False
+In-adoption time,Frontal_Mid_L,0.210886,False
+In-adoption time,Frontal_Mid_R,-1.88695,False
+In-adoption time,Frontal_Mid_Orb_L,3.00279,False
+In-adoption time,Frontal_Mid_Orb_R,0.964425,False
+In-adoption time,Frontal_Inf_Oper_L,3.57974,True
+In-adoption time,Frontal_Inf_Oper_R,1.88326,False
+In-adoption time,Frontal_Inf_Tri_L,4.15793,True
+In-adoption time,Frontal_Inf_Tri_R,2.99612,False
+In-adoption time,Frontal_Inf_Orb_L,1.77058,False
+In-adoption time,Frontal_Inf_Orb_R,3.61397,True
+In-adoption time,Rolandic_Oper_L,3.7162,True
+In-adoption time,Rolandic_Oper_R,2.11015,False
+In-adoption time,Supp_Motor_Area_L,2.22479,False
+In-adoption time,Supp_Motor_Area_R,2.26014,False
+In-adoption time,Olfactory_L,-0.598768,False
+In-adoption time,Olfactory_R,-1.78149,False
+In-adoption time,Frontal_Sup_Medial_L,1.6747,False
+In-adoption time,Frontal_Sup_Medial_R,2.53177,False
+In-adoption time,Frontal_Med_Orb_L,4.38985,True
+In-adoption time,Frontal_Med_Orb_R,2.88826,False
+In-adoption time,Rectus_L,1.78664,False
+In-adoption time,Rectus_R,0.363112,False
+In-adoption time,Insula_L,1.60598,False
+In-adoption time,Insula_R,2.90993,False
+In-adoption time,Cingulum_Ant_L,3.13784,False
+In-adoption time,Cingulum_Ant_R,1.52343,False
+In-adoption time,Cingulum_Mid_L,2.70112,False
+In-adoption time,Cingulum_Mid_R,3.31265,False
+In-adoption time,Cingulum_Post_L,1.50682,False
+In-adoption time,Cingulum_Post_R,3.23372,False
+In-adoption time,Hippocampus_L,2.49517,False
+In-adoption time,Hippocampus_R,4.19853,True
+In-adoption time,ParaHippocampal_L,-2.01725,False
+In-adoption time,ParaHippocampal_R,1.69194,False
+In-adoption time,Amygdala_L,3.16888,False
+In-adoption time,Amygdala_R,0.420794,False
+In-adoption time,Calcarine_L,2.83976,False
+In-adoption time,Calcarine_R,0.72764,False
+In-adoption time,Cuneus_L,2.08548,False
+In-adoption time,Cuneus_R,4.2681,True
+In-adoption time,Lingual_L,0.137447,False
+In-adoption time,Lingual_R,1.85029,False
+In-adoption time,Occipital_Sup_L,3.69911,True
+In-adoption time,Occipital_Sup_R,2.58727,False
+In-adoption time,Occipital_Mid_L,0.631544,False
+In-adoption time,Occipital_Mid_R,-0.178226,False
+In-adoption time,Occipital_Inf_L,-1.55141,False
+In-adoption time,Occipital_Inf_R,-0.0593884,False
+In-adoption time,Fusiform_L,-0.116483,False
+In-adoption time,Fusiform_R,1.94899,False
+In-adoption time,Postcentral_L,1.92874,False
+In-adoption time,Postcentral_R,3.36287,False
+In-adoption time,Parietal_Sup_L,0.465426,False
+In-adoption time,Parietal_Sup_R,1.75786,False
+In-adoption time,Parietal_Inf_L,-0.569711,False
+In-adoption time,Parietal_Inf_R,-1.72164,False
+In-adoption time,SupraMarginal_L,2.38378,False
+In-adoption time,SupraMarginal_R,1.68128,False
+In-adoption time,Angular_L,0.0901559,False
+In-adoption time,Angular_R,-0.0125611,False
+In-adoption time,Precuneus_L,2.62193,False
+In-adoption time,Precuneus_R,3.39161,False
+In-adoption time,Paracentral_Lobule_L,2.24503,False
+In-adoption time,Paracentral_Lobule_R,1.16082,False
+In-adoption time,Caudate_L,2.05852,False
+In-adoption time,Caudate_R,0.322353,False
+In-adoption time,Putamen_L,3.43323,False
+In-adoption time,Putamen_R,3.83034,True
+In-adoption time,Pallidum_L,2.15138,False
+In-adoption time,Pallidum_R,4.81543,True
+In-adoption time,Thalamus_L,1.95169,False
+In-adoption time,Thalamus_R,2.96918,False
+In-adoption time,Heschl_L,2.22883,False
+In-adoption time,Heschl_R,0.353082,False
+In-adoption time,Temporal_Sup_L,5.05749,True
+In-adoption time,Temporal_Sup_R,3.07547,False
+In-adoption time,Temporal_Pole_Sup_L,4.83033,True
+In-adoption time,Temporal_Pole_Sup_R,1.83464,False
+In-adoption time,Temporal_Mid_L,1.86314,False
+In-adoption time,Temporal_Mid_R,2.5469,False
+In-adoption time,Temporal_Pole_Mid_L,3.24974,False
+In-adoption time,Temporal_Pole_Mid_R,1.8926,False
+In-adoption time,Temporal_Inf_L,0.209698,False
+In-adoption time,Temporal_Inf_R,1.27419,False
+Out-adoption time,Precentral_L,1.43641,False
+Out-adoption time,Precentral_R,3.17008,False
+Out-adoption time,Frontal_Sup_L,0.0326716,False
+Out-adoption time,Frontal_Sup_R,1.05102,False
+Out-adoption time,Frontal_Sup_Orb_L,0.168779,False
+Out-adoption time,Frontal_Sup_Orb_R,1.31721,False
+Out-adoption time,Frontal_Mid_L,0.259382,False
+Out-adoption time,Frontal_Mid_R,-1.56234,False
+Out-adoption time,Frontal_Mid_Orb_L,2.77197,False
+Out-adoption time,Frontal_Mid_Orb_R,1.00604,False
+Out-adoption time,Frontal_Inf_Oper_L,3.52186,False
+Out-adoption time,Frontal_Inf_Oper_R,2.17369,False
+Out-adoption time,Frontal_Inf_Tri_L,4.52784,True
+Out-adoption time,Frontal_Inf_Tri_R,2.31299,False
+Out-adoption time,Frontal_Inf_Orb_L,2.14035,False
+Out-adoption time,Frontal_Inf_Orb_R,3.77229,True
+Out-adoption time,Rolandic_Oper_L,4.30034,True
+Out-adoption time,Rolandic_Oper_R,2.25493,False
+Out-adoption time,Supp_Motor_Area_L,2.99357,False
+Out-adoption time,Supp_Motor_Area_R,2.4913,False
+Out-adoption time,Olfactory_L,-1.40387,False
+Out-adoption time,Olfactory_R,-3.15989,False
+Out-adoption time,Frontal_Sup_Medial_L,1.63237,False
+Out-adoption time,Frontal_Sup_Medial_R,2.55904,False
+Out-adoption time,Frontal_Med_Orb_L,4.32004,True
+Out-adoption time,Frontal_Med_Orb_R,2.78166,False
+Out-adoption time,Rectus_L,2.09293,False
+Out-adoption time,Rectus_R,-0.372557,False
+Out-adoption time,Insula_L,1.57848,False
+Out-adoption time,Insula_R,2.54342,False
+Out-adoption time,Cingulum_Ant_L,2.66155,False
+Out-adoption time,Cingulum_Ant_R,2.29963,False
+Out-adoption time,Cingulum_Mid_L,3.32686,False
+Out-adoption time,Cingulum_Mid_R,3.28859,False
+Out-adoption time,Cingulum_Post_L,1.68641,False
+Out-adoption time,Cingulum_Post_R,2.7983,False
+Out-adoption time,Hippocampus_L,1.46572,False
+Out-adoption time,Hippocampus_R,2.46435,False
+Out-adoption time,ParaHippocampal_L,-3.58694,True
+Out-adoption time,ParaHippocampal_R,-0.871273,False
+Out-adoption time,Amygdala_L,1.96758,False
+Out-adoption time,Amygdala_R,-0.112902,False
+Out-adoption time,Calcarine_L,2.75498,False
+Out-adoption time,Calcarine_R,0.0641127,False
+Out-adoption time,Cuneus_L,2.12698,False
+Out-adoption time,Cuneus_R,4.08397,True
+Out-adoption time,Lingual_L,-2.28149,False
+Out-adoption time,Lingual_R,0.623588,False
+Out-adoption time,Occipital_Sup_L,3.74982,True
+Out-adoption time,Occipital_Sup_R,2.55591,False
+Out-adoption time,Occipital_Mid_L,0.30113,False
+Out-adoption time,Occipital_Mid_R,-0.59193,False
+Out-adoption time,Occipital_Inf_L,-1.78421,False
+Out-adoption time,Occipital_Inf_R,-0.218876,False
+Out-adoption time,Fusiform_L,-2.41741,False
+Out-adoption time,Fusiform_R,-0.981563,False
+Out-adoption time,Postcentral_L,2.45541,False
+Out-adoption time,Postcentral_R,3.55034,False
+Out-adoption time,Parietal_Sup_L,0.778154,False
+Out-adoption time,Parietal_Sup_R,2.57762,False
+Out-adoption time,Parietal_Inf_L,-0.0480898,False
+Out-adoption time,Parietal_Inf_R,-1.80643,False
+Out-adoption time,SupraMarginal_L,2.52488,False
+Out-adoption time,SupraMarginal_R,1.89292,False
+Out-adoption time,Angular_L,-0.0185291,False
+Out-adoption time,Angular_R,0.187455,False
+Out-adoption time,Precuneus_L,2.62563,False
+Out-adoption time,Precuneus_R,2.95337,False
+Out-adoption time,Paracentral_Lobule_L,3.09956,False
+Out-adoption time,Paracentral_Lobule_R,1.87361,False
+Out-adoption time,Caudate_L,1.68388,False
+Out-adoption time,Caudate_R,0.959844,False
+Out-adoption time,Putamen_L,4.21965,True
+Out-adoption time,Putamen_R,4.79193,True
+Out-adoption time,Pallidum_L,2.56781,False
+Out-adoption time,Pallidum_R,5.50109,True
+Out-adoption time,Thalamus_L,2.60625,False
+Out-adoption time,Thalamus_R,2.44833,False
+Out-adoption time,Heschl_L,2.2546,False
+Out-adoption time,Heschl_R,0.419572,False
+Out-adoption time,Temporal_Sup_L,4.83903,True
+Out-adoption time,Temporal_Sup_R,3.24579,False
+Out-adoption time,Temporal_Pole_Sup_L,4.39407,True
+Out-adoption time,Temporal_Pole_Sup_R,1.83518,False
+Out-adoption time,Temporal_Mid_L,1.1623,False
+Out-adoption time,Temporal_Mid_R,1.85847,False
+Out-adoption time,Temporal_Pole_Mid_L,2.33938,False
+Out-adoption time,Temporal_Pole_Mid_R,1.41131,False
+Out-adoption time,Temporal_Inf_L,-0.835715,False
+Out-adoption time,Temporal_Inf_R,0.815593,False
+Spreading ability,Precentral_L,-1.7076,False
+Spreading ability,Precentral_R,-1.256,False
+Spreading ability,Frontal_Sup_L,-1.49455,False
+Spreading ability,Frontal_Sup_R,-0.322081,False
+Spreading ability,Frontal_Sup_Orb_L,1.92532,False
+Spreading ability,Frontal_Sup_Orb_R,0.58566,False
+Spreading ability,Frontal_Mid_L,-0.700484,False
+Spreading ability,Frontal_Mid_R,-0.111624,False
+Spreading ability,Frontal_Mid_Orb_L,-1.40702,False
+Spreading ability,Frontal_Mid_Orb_R,-1.26728,False
+Spreading ability,Frontal_Inf_Oper_L,-1.76736,False
+Spreading ability,Frontal_Inf_Oper_R,0.169985,False
+Spreading ability,Frontal_Inf_Tri_L,-4.04767,True
+Spreading ability,Frontal_Inf_Tri_R,0.225308,False
+Spreading ability,Frontal_Inf_Orb_L,1.4953,False
+Spreading ability,Frontal_Inf_Orb_R,0.0801371,False
+Spreading ability,Rolandic_Oper_L,2.16337,False
+Spreading ability,Rolandic_Oper_R,2.21474,False
+Spreading ability,Supp_Motor_Area_L,-3.51738,False
+Spreading ability,Supp_Motor_Area_R,-1.81384,False
+Spreading ability,Olfactory_L,1.2326,False
+Spreading ability,Olfactory_R,4.12126,True
+Spreading ability,Frontal_Sup_Medial_L,-3.41341,False
+Spreading ability,Frontal_Sup_Medial_R,-5.29158,True
+Spreading ability,Frontal_Med_Orb_L,-5.38898,True
+Spreading ability,Frontal_Med_Orb_R,-3.90702,True
+Spreading ability,Rectus_L,0.54405,False
+Spreading ability,Rectus_R,2.15111,False
+Spreading ability,Insula_L,0.531145,False
+Spreading ability,Insula_R,-1.18226,False
+Spreading ability,Cingulum_Ant_L,0.474869,False
+Spreading ability,Cingulum_Ant_R,-1.61297,False
+Spreading ability,Cingulum_Mid_L,0.467103,False
+Spreading ability,Cingulum_Mid_R,-2.07756,False
+Spreading ability,Cingulum_Post_L,-1.94175,False
+Spreading ability,Cingulum_Post_R,-2.11599,False
+Spreading ability,Hippocampus_L,0.217858,False
+Spreading ability,Hippocampus_R,2.3456,False
+Spreading ability,ParaHippocampal_L,2.00685,False
+Spreading ability,ParaHippocampal_R,3.13228,False
+Spreading ability,Amygdala_L,5.38386,True
+Spreading ability,Amygdala_R,1.07075,False
+Spreading ability,Calcarine_L,-0.451598,False
+Spreading ability,Calcarine_R,0.0999823,False
+Spreading ability,Cuneus_L,-0.931188,False
+Spreading ability,Cuneus_R,-1.99716,False
+Spreading ability,Lingual_L,2.85018,False
+Spreading ability,Lingual_R,1.6101,False
+Spreading ability,Occipital_Sup_L,-1.3241,False
+Spreading ability,Occipital_Sup_R,0.145508,False
+Spreading ability,Occipital_Mid_L,-1.23369,False
+Spreading ability,Occipital_Mid_R,-1.06779,False
+Spreading ability,Occipital_Inf_L,0.631024,False
+Spreading ability,Occipital_Inf_R,1.08507,False
+Spreading ability,Fusiform_L,5.01293,True
+Spreading ability,Fusiform_R,3.53155,False
+Spreading ability,Postcentral_L,-1.52776,False
+Spreading ability,Postcentral_R,0.0614868,False
+Spreading ability,Parietal_Sup_L,-3.1007,False
+Spreading ability,Parietal_Sup_R,-3.89048,True
+Spreading ability,Parietal_Inf_L,-1.42151,False
+Spreading ability,Parietal_Inf_R,-0.293297,False
+Spreading ability,SupraMarginal_L,-0.341909,False
+Spreading ability,SupraMarginal_R,1.4325,False
+Spreading ability,Angular_L,0.204228,False
+Spreading ability,Angular_R,-1.97978,False
+Spreading ability,Precuneus_L,-0.305681,False
+Spreading ability,Precuneus_R,-1.7377,False
+Spreading ability,Paracentral_Lobule_L,-1.81903,False
+Spreading ability,Paracentral_Lobule_R,-0.581434,False
+Spreading ability,Caudate_L,-2.83199,False
+Spreading ability,Caudate_R,-1.72076,False
+Spreading ability,Putamen_L,-1.26496,False
+Spreading ability,Putamen_R,-3.88994,True
+Spreading ability,Pallidum_L,-1.92163,False
+Spreading ability,Pallidum_R,-4.0049,True
+Spreading ability,Thalamus_L,-1.74416,False
+Spreading ability,Thalamus_R,0.350164,False
+Spreading ability,Heschl_L,1.06236,False
+Spreading ability,Heschl_R,3.82997,True
+Spreading ability,Temporal_Sup_L,0.187166,False
+Spreading ability,Temporal_Sup_R,0.0950503,False
+Spreading ability,Temporal_Pole_Sup_L,-3.72846,True
+Spreading ability,Temporal_Pole_Sup_R,-0.748109,False
+Spreading ability,Temporal_Mid_L,-0.310429,False
+Spreading ability,Temporal_Mid_R,-0.778724,False
+Spreading ability,Temporal_Pole_Mid_L,1.27059,False
+Spreading ability,Temporal_Pole_Mid_R,-1.39897,False
+Spreading ability,Temporal_Inf_L,1.11328,False
+Spreading ability,Temporal_Inf_R,-1.05547,False
+Competitiveness,Precentral_L,-0.184672909,False
+Competitiveness,Precentral_R,-1.678121293,False
+Competitiveness,Frontal_Sup_L,2.069246306,False
+Competitiveness,Frontal_Sup_R,0.61638659,False
+Competitiveness,Frontal_Sup_Orb_L,1.838426658,False
+Competitiveness,Frontal_Sup_Orb_R,0.934008274,False
+Competitiveness,Frontal_Mid_L,0.573756074,False
+Competitiveness,Frontal_Mid_R,1.285408734,False
+Competitiveness,Frontal_Mid_Orb_L,-1.434247028,False
+Competitiveness,Frontal_Mid_Orb_R,0.977311295,False
+Competitiveness,Frontal_Inf_Oper_L,-2.596204113,False
+Competitiveness,Frontal_Inf_Oper_R,-0.970717332,False
+Competitiveness,Frontal_Inf_Tri_L,-3.832124297,True
+Competitiveness,Frontal_Inf_Tri_R,-1.415555845,False
+Competitiveness,Frontal_Inf_Orb_L,-0.849295768,False
+Competitiveness,Frontal_Inf_Orb_R,-2.570702014,False
+Competitiveness,Rolandic_Oper_L,-2.123502439,False
+Competitiveness,Rolandic_Oper_R,-1.403623209,False
+Competitiveness,Supp_Motor_Area_L,-1.512608048,False
+Competitiveness,Supp_Motor_Area_R,-1.241820477,False
+Competitiveness,Olfactory_L,3.767666378,True
+Competitiveness,Olfactory_R,4.74614681,True
+Competitiveness,Frontal_Sup_Medial_L,0.409579546,False
+Competitiveness,Frontal_Sup_Medial_R,-1.615771486,False
+Competitiveness,Frontal_Med_Orb_L,-3.525448569,False
+Competitiveness,Frontal_Med_Orb_R,-1.014012167,False
+Competitiveness,Rectus_L,-0.339414236,False
+Competitiveness,Rectus_R,1.510461556,False
+Competitiveness,Insula_L,-0.663629044,False
+Competitiveness,Insula_R,-1.042806183,False
+Competitiveness,Cingulum_Ant_L,-0.325073142,False
+Competitiveness,Cingulum_Ant_R,-0.908416,False
+Competitiveness,Cingulum_Mid_L,-1.538843385,False
+Competitiveness,Cingulum_Mid_R,-1.605187583,False
+Competitiveness,Cingulum_Post_L,0.24951581,False
+Competitiveness,Cingulum_Post_R,-1.071170162,False
+Competitiveness,Hippocampus_L,-1.088594067,False
+Competitiveness,Hippocampus_R,-1.419018781,False
+Competitiveness,ParaHippocampal_L,4.927675891,True
+Competitiveness,ParaHippocampal_R,2.514664153,False
+Competitiveness,Amygdala_L,-0.736620379,False
+Competitiveness,Amygdala_R,1.792411098,False
+Competitiveness,Calcarine_L,-1.628518817,False
+Competitiveness,Calcarine_R,1.995474104,False
+Competitiveness,Cuneus_L,-0.643823781,False
+Competitiveness,Cuneus_R,-2.265503378,False
+Competitiveness,Lingual_L,3.766720735,True
+Competitiveness,Lingual_R,1.114503101,False
+Competitiveness,Occipital_Sup_L,-2.698232702,False
+Competitiveness,Occipital_Sup_R,0.032905896,False
+Competitiveness,Occipital_Mid_L,0.688007137,False
+Competitiveness,Occipital_Mid_R,1.573618837,False
+Competitiveness,Occipital_Inf_L,2.43903797,False
+Competitiveness,Occipital_Inf_R,1.479437399,False
+Competitiveness,Fusiform_L,3.917833959,True
+Competitiveness,Fusiform_R,2.711739248,False
+Competitiveness,Postcentral_L,-0.483755409,False
+Competitiveness,Postcentral_R,-1.604384177,False
+Competitiveness,Parietal_Sup_L,0.665601497,False
+Competitiveness,Parietal_Sup_R,-0.590833838,False
+Competitiveness,Parietal_Inf_L,1.72599652,False
+Competitiveness,Parietal_Inf_R,3.398229589,False
+Competitiveness,SupraMarginal_L,-2.001955638,False
+Competitiveness,SupraMarginal_R,-0.877799217,False
+Competitiveness,Angular_L,1.77877539,False
+Competitiveness,Angular_R,0.653901982,False
+Competitiveness,Precuneus_L,-1.024437155,False
+Competitiveness,Precuneus_R,-0.251623913,False
+Competitiveness,Paracentral_Lobule_L,-1.798320895,False
+Competitiveness,Paracentral_Lobule_R,-0.923594206,False
+Competitiveness,Caudate_L,-0.388465014,False
+Competitiveness,Caudate_R,0.602810632,False
+Competitiveness,Putamen_L,-3.166092896,False
+Competitiveness,Putamen_R,-4.338667802,True
+Competitiveness,Pallidum_L,-1.786981653,False
+Competitiveness,Pallidum_R,-4.938612321,True
+Competitiveness,Thalamus_L,-2.225501535,False
+Competitiveness,Thalamus_R,-1.287974675,False
+Competitiveness,Heschl_L,-0.821679094,False
+Competitiveness,Heschl_R,0.46913484,False
+Competitiveness,Temporal_Sup_L,-3.661072008,True
+Competitiveness,Temporal_Sup_R,-2.349249014,False
+Competitiveness,Temporal_Pole_Sup_L,-3.603107389,False
+Competitiveness,Temporal_Pole_Sup_R,-0.700394922,False
+Competitiveness,Temporal_Mid_L,-0.222679942,False
+Competitiveness,Temporal_Mid_R,-1.4921272,False
+Competitiveness,Temporal_Pole_Mid_L,-1.120445602,False
+Competitiveness,Temporal_Pole_Mid_R,-0.691303251,False
+Competitiveness,Temporal_Inf_L,1.93551932,False
+Competitiveness,Temporal_Inf_R,-0.006986004,False
+Speed-up,Precentral_L,-0.739843,False
+Speed-up,Precentral_R,-2.414682,False
+Speed-up,Frontal_Sup_L,-1.599013,False
+Speed-up,Frontal_Sup_R,-0.376522,False
+Speed-up,Frontal_Sup_Orb_L,-1.693745,False
+Speed-up,Frontal_Sup_Orb_R,-0.578538,False
+Speed-up,Frontal_Mid_L,-0.221262,False
+Speed-up,Frontal_Mid_R,-0.695575,False
+Speed-up,Frontal_Mid_Orb_L,-0.475486,False
+Speed-up,Frontal_Mid_Orb_R,-0.801807,False
+Speed-up,Frontal_Inf_Oper_L,-1.756699,False
+Speed-up,Frontal_Inf_Oper_R,-0.67908,False
+Speed-up,Frontal_Inf_Tri_L,-3.667637,True
+Speed-up,Frontal_Inf_Tri_R,-1.252913,False
+Speed-up,Frontal_Inf_Orb_L,-0.421151,False
+Speed-up,Frontal_Inf_Orb_R,-1.956453,False
+Speed-up,Rolandic_Oper_L,0.479773,False
+Speed-up,Rolandic_Oper_R,-0.103222,False
+Speed-up,Supp_Motor_Area_L,-2.212178,False
+Speed-up,Supp_Motor_Area_R,-1.995829,False
+Speed-up,Olfactory_L,-0.333983,False
+Speed-up,Olfactory_R,2.278798,False
+Speed-up,Frontal_Sup_Medial_L,-2.672384,False
+Speed-up,Frontal_Sup_Medial_R,-4.210893,True
+Speed-up,Frontal_Med_Orb_L,-3.478364,False
+Speed-up,Frontal_Med_Orb_R,-2.788936,False
+Speed-up,Rectus_L,-0.274381,False
+Speed-up,Rectus_R,2.747192,False
+Speed-up,Insula_L,-1.89752,False
+Speed-up,Insula_R,-2.033888,False
+Speed-up,Cingulum_Ant_L,-2.065937,False
+Speed-up,Cingulum_Ant_R,-2.050136,False
+Speed-up,Cingulum_Mid_L,-2.160579,False
+Speed-up,Cingulum_Mid_R,-2.992344,False
+Speed-up,Cingulum_Post_L,-1.46188,False
+Speed-up,Cingulum_Post_R,-1.198807,False
+Speed-up,Hippocampus_L,-0.847357,False
+Speed-up,Hippocampus_R,1.691481,False
+Speed-up,ParaHippocampal_L,0.754274,False
+Speed-up,ParaHippocampal_R,0.848253,False
+Speed-up,Amygdala_L,3.095751,False
+Speed-up,Amygdala_R,1.575544,False
+Speed-up,Calcarine_L,-1.696503,False
+Speed-up,Calcarine_R,-0.962824,False
+Speed-up,Cuneus_L,-1.785497,False
+Speed-up,Cuneus_R,-2.348025,False
+Speed-up,Lingual_L,-1.921757,False
+Speed-up,Lingual_R,0.238732,False
+Speed-up,Occipital_Sup_L,-1.305544,False
+Speed-up,Occipital_Sup_R,-1.458474,False
+Speed-up,Occipital_Mid_L,-1.452686,False
+Speed-up,Occipital_Mid_R,-1.335587,False
+Speed-up,Occipital_Inf_L,0.089219,False
+Speed-up,Occipital_Inf_R,0.796018,False
+Speed-up,Fusiform_L,3.598338,True
+Speed-up,Fusiform_R,0.537907,False
+Speed-up,Postcentral_L,-1.501531,False
+Speed-up,Postcentral_R,-1.189707,False
+Speed-up,Parietal_Sup_L,-1.092677,False
+Speed-up,Parietal_Sup_R,-3.552713,False
+Speed-up,Parietal_Inf_L,-0.019458,False
+Speed-up,Parietal_Inf_R,-1.043642,False
+Speed-up,SupraMarginal_L,-1.440428,False
+Speed-up,SupraMarginal_R,0.103093,False
+Speed-up,Angular_L,0.442985,False
+Speed-up,Angular_R,-1.675913,False
+Speed-up,Precuneus_L,-2.304668,False
+Speed-up,Precuneus_R,-2.453203,False
+Speed-up,Paracentral_Lobule_L,-2.793583,False
+Speed-up,Paracentral_Lobule_R,-2.462505,False
+Speed-up,Caudate_L,-1.618805,False
+Speed-up,Caudate_R,-1.238061,False
+Speed-up,Putamen_L,-0.453536,False
+Speed-up,Putamen_R,-1.044369,False
+Speed-up,Pallidum_L,-2.074155,False
+Speed-up,Pallidum_R,-5.509908,True
+Speed-up,Thalamus_L,-3.314863,False
+Speed-up,Thalamus_R,0.179001,False
+Speed-up,Heschl_L,-0.100761,False
+Speed-up,Heschl_R,1.013263,False
+Speed-up,Temporal_Sup_L,-1.401563,False
+Speed-up,Temporal_Sup_R,-1.614551,False
+Speed-up,Temporal_Pole_Sup_L,-1.404112,False
+Speed-up,Temporal_Pole_Sup_R,-1.075963,False
+Speed-up,Temporal_Mid_L,-1.437182,False
+Speed-up,Temporal_Mid_R,-1.250995,False
+Speed-up,Temporal_Pole_Mid_L,-1.764914,False
+Speed-up,Temporal_Pole_Mid_R,-1.073753,False
+Speed-up,Temporal_Inf_L,0.954269,False
+Speed-up,Temporal_Inf_R,-1.065928,False
