@@ -1,0 +1,128 @@
+﻿Metric,Region,t_value,Permutation_P,Bonferroni_corrected_P
+Competitiveness,Angular_L,4.585,0.0001,0.0090
+Competitiveness,Calcarine_R,-6.152,0.0001,0.0090
+Competitiveness,Caudate_R,-5.938,0.0001,0.0090
+Competitiveness,Cuneus_L,-5.069,0.0001,0.0090
+Competitiveness,Cuneus_R,-4.081,0.0001,0.0090
+Competitiveness,Frontal_Inf_Tri_L,4.796,0.0001,0.0090
+Competitiveness,Frontal_Inf_Tri_R,6.211,0.0001,0.0090
+Competitiveness,Frontal_Med_Orb_L,-4.144,0.0002,0.0180
+Competitiveness,Frontal_Med_Orb_R,-3.676,0.0003,0.0270
+Competitiveness,Frontal_Mid_L,5.886,0.0001,0.0090
+Competitiveness,Frontal_Mid_Orb_L,4.114,0.0002,0.0180
+Competitiveness,Frontal_Mid_Orb_R,5.907,0.0001,0.0090
+Competitiveness,Frontal_Mid_R,9.524,0.0001,0.0090
+Competitiveness,Frontal_Sup_L,7.507,0.0001,0.0090
+Competitiveness,Frontal_Sup_R,7.934,0.0001,0.0090
+Competitiveness,Fusiform_L,4.021,0.0002,0.0180
+Competitiveness,Fusiform_R,3.827,0.0002,0.0180
+Competitiveness,Occipital_Inf_L,3.871,0.0001,0.0090
+Competitiveness,Occipital_Mid_L,4.630,0.0001,0.0090
+Competitiveness,Olfactory_L,3.581,0.0005,0.0450
+Competitiveness,Pallidum_R,-4.836,0.0001,0.0090
+Competitiveness,ParaHippocampal_L,5.062,0.0001,0.0090
+Competitiveness,Putamen_L,-4.622,0.0002,0.0180
+Competitiveness,Putamen_R,-5.305,0.0001,0.0090
+Competitiveness,Rectus_L,-4.108,0.0001,0.0090
+Competitiveness,Rectus_R,-4.994,0.0001,0.0090
+Competitiveness,Rolandic_Oper_L,-3.749,0.0003,0.0270
+Competitiveness,Rolandic_Oper_R,-3.535,0.0004,0.0360
+Competitiveness,Temporal_Inf_L,4.621,0.0001,0.0090
+Competitiveness,Temporal_Inf_R,5.976,0.0001,0.0090
+Competitiveness,Temporal_Pole_Mid_L,4.024,0.0001,0.0090
+Competitiveness,Temporal_Pole_Sup_L,-5.179,0.0001,0.0090
+Competitiveness,Temporal_Pole_Sup_R,-4.815,0.0001,0.0090
+Competitiveness,Temporal_Sup_R,-4.890,0.0001,0.0090
+In-adoption time,Angular_L,-5.379,0.0001,0.0090
+In-adoption time,Angular_R,-3.528,0.0004,0.0360
+In-adoption time,Calcarine_R,4.074,0.0002,0.0180
+In-adoption time,Caudate_R,4.943,0.0001,0.0090
+In-adoption time,Cuneus_L,3.687,0.0003,0.0270
+In-adoption time,Frontal_Inf_Tri_L,-3.807,0.0002,0.0180
+In-adoption time,Frontal_Inf_Tri_R,-5.145,0.0001,0.0090
+In-adoption time,Frontal_Mid_L,-4.823,0.0001,0.0090
+In-adoption time,Frontal_Mid_Orb_R,-5.047,0.0001,0.0090
+In-adoption time,Frontal_Mid_R,-7.945,0.0001,0.0090
+In-adoption time,Frontal_Sup_L,-6.059,0.0001,0.0090
+In-adoption time,Frontal_Sup_Medial_L,-3.674,0.0003,0.0270
+In-adoption time,Frontal_Sup_R,-7.452,0.0001,0.0090
+In-adoption time,Occipital_Inf_L,-4.612,0.0001,0.0090
+In-adoption time,Occipital_Mid_L,-3.799,0.0002,0.0180
+In-adoption time,Occipital_Mid_R,-3.533,0.0003,0.0270
+In-adoption time,Olfactory_L,-3.953,0.0004,0.0360
+In-adoption time,Pallidum_R,3.681,0.0003,0.0270
+In-adoption time,ParaHippocampal_L,-6.584,0.0001,0.0090
+In-adoption time,Postcentral_L,-3.503,0.0005,0.0450
+In-adoption time,Putamen_R,4.315,0.0002,0.0180
+In-adoption time,Rectus_L,3.699,0.0003,0.0270
+In-adoption time,Rectus_R,3.757,0.0005,0.0450
+In-adoption time,Temporal_Inf_L,-3.613,0.0003,0.0270
+In-adoption time,Temporal_Inf_R,-3.731,0.0002,0.0180
+Out-adoption time,Angular_L,-5.484,0.0001,0.0090
+Out-adoption time,Angular_R,-3.874,0.0004,0.0360
+Out-adoption time,Calcarine_R,5.288,0.0001,0.0090
+Out-adoption time,Caudate_R,5.926,0.0001,0.0090
+Out-adoption time,Cuneus_L,4.878,0.0001,0.0090
+Out-adoption time,Frontal_Inf_Tri_L,-5.049,0.0001,0.0090
+Out-adoption time,Frontal_Inf_Tri_R,-6.269,0.0001,0.0090
+Out-adoption time,Frontal_Med_Orb_L,3.461,0.0005,0.0450
+Out-adoption time,Frontal_Mid_L,-5.855,0.0001,0.0090
+Out-adoption time,Frontal_Mid_Orb_L,-4.128,0.0002,0.0180
+Out-adoption time,Frontal_Mid_Orb_R,-6.284,0.0001,0.0090
+Out-adoption time,Frontal_Mid_R,-9.753,0.0001,0.0090
+Out-adoption time,Frontal_Sup_L,-6.938,0.0001,0.0090
+Out-adoption time,Frontal_Sup_R,-8.135,0.0001,0.0090
+Out-adoption time,Fusiform_R,-3.676,0.0004,0.0360
+Out-adoption time,Occipital_Inf_L,-4.272,0.0001,0.0090
+Out-adoption time,Occipital_Mid_L,-4.749,0.0001,0.0090
+Out-adoption time,Pallidum_R,4.321,0.0001,0.0090
+Out-adoption time,ParaHippocampal_L,-5.293,0.0001,0.0090
+Out-adoption time,Paracentral_Lobule_L,3.617,0.0004,0.0360
+Out-adoption time,Putamen_L,4.463,0.0001,0.0090
+Out-adoption time,Putamen_R,5.864,0.0001,0.0090
+Out-adoption time,Rectus_L,3.849,0.0002,0.0180
+Out-adoption time,Rectus_R,4.459,0.0001,0.0090
+Out-adoption time,Temporal_Inf_L,-4.918,0.0001,0.0090
+Out-adoption time,Temporal_Inf_R,-5.934,0.0001,0.0090
+Out-adoption time,Temporal_Pole_Mid_L,-4.373,0.0001,0.0090
+Out-adoption time,Temporal_Pole_Sup_L,4.169,0.0001,0.0090
+Out-adoption time,Temporal_Pole_Sup_R,3.492,0.0003,0.0270
+Out-adoption time,Temporal_Sup_R,3.934,0.0003,0.0270
+Speed-up,Angular_L,4.832,0.0001,0.0090
+Speed-up,Frontal_Inf_Tri_R,5.249,0.0001,0.0090
+Speed-up,Frontal_Med_Orb_R,-5.339,0.0001,0.0090
+Speed-up,Frontal_Mid_L,4.386,0.0001,0.0090
+Speed-up,Frontal_Mid_Orb_L,4.431,0.0001,0.0090
+Speed-up,Frontal_Mid_Orb_R,4.618,0.0001,0.0090
+Speed-up,Frontal_Mid_R,5.244,0.0001,0.0090
+Speed-up,Frontal_Sup_L,4.476,0.0001,0.0090
+Speed-up,Pallidum_R,-4.180,0.0001,0.0090
+Speed-up,Temporal_Inf_L,5.472,0.0001,0.0090
+Speed-up,Temporal_Inf_R,6.287,0.0001,0.0090
+Speed-up,Temporal_Mid_L,4.003,0.0001,0.0090
+Spreading ability,Angular_L,5.612,0.0001,0.0090
+Spreading ability,Angular_R,3.710,0.0004,0.0360
+Spreading ability,Caudate_R,-4.375,0.0001,0.0090
+Spreading ability,Cingulum_Ant_R,-3.988,0.0001,0.0090
+Spreading ability,Cingulum_Post_L,-4.045,0.0002,0.0180
+Spreading ability,Frontal_Inf_Oper_R,4.404,0.0001,0.0090
+Spreading ability,Frontal_Inf_Orb_R,4.843,0.0001,0.0090
+Spreading ability,Frontal_Inf_Tri_R,6.218,0.0001,0.0090
+Spreading ability,Frontal_Med_Orb_R,-5.696,0.0001,0.0090
+Spreading ability,Frontal_Mid_L,4.282,0.0001,0.0090
+Spreading ability,Frontal_Mid_Orb_L,4.653,0.0001,0.0090
+Spreading ability,Frontal_Mid_Orb_R,6.919,0.0001,0.0090
+Spreading ability,Frontal_Mid_R,6.182,0.0001,0.0090
+Spreading ability,Frontal_Sup_Orb_R,3.723,0.0004,0.0360
+Spreading ability,Frontal_Sup_R,6.409,0.0001,0.0090
+Spreading ability,Pallidum_L,-4.137,0.0001,0.0090
+Spreading ability,Pallidum_R,-6.481,0.0001,0.0090
+Spreading ability,Parietal_Sup_L,4.051,0.0002,0.0180
+Spreading ability,Rolandic_Oper_L,-3.774,0.0003,0.0270
+Spreading ability,Temporal_Inf_L,5.339,0.0001,0.0090
+Spreading ability,Temporal_Inf_R,7.996,0.0001,0.0090
+Spreading ability,Temporal_Mid_L,4.949,0.0001,0.0090
+Spreading ability,Temporal_Pole_Mid_L,4.436,0.0001,0.0090
+Spreading ability,Temporal_Pole_Mid_R,6.168,0.0001,0.0090
+Spreading ability,Temporal_Pole_Sup_L,-4.123,0.0001,0.0090
+Spreading ability,Temporal_Pole_Sup_R,-5.234,0.0001,0.0090

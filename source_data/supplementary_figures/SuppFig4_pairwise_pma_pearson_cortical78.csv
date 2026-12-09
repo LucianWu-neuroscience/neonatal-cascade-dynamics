@@ -1,0 +1,6 @@
+,Out-adoption time,In-adoption time,Spreading ability,Cooperative speed-up,Competitiveness
+Out-adoption time,1.000000,0.972824,-0.820787,-0.859469,-0.965429
+In-adoption time,0.972824,1.000000,-0.727103,-0.791088,-0.909570
+Spreading ability,-0.820787,-0.727103,1.000000,0.876148,0.825143
+Cooperative speed-up,-0.859469,-0.791088,0.876148,1.000000,0.870198
+Competitiveness,-0.965429,-0.909570,0.825143,0.870198,1.000000

@@ -1,0 +1,91 @@
+﻿AAL_Label,AAL_ROI,Best_Component,RSN,Overlap_Ratio,Final_RSN,Canonical_RSN
+1,1 Precentral_L,7,Lateral motor,0.8502793296089386,Lateral motor,Primary Sensorimotor
+2,2 Precentral_R,7,Lateral motor,0.8132387706855791,Lateral motor,Primary Sensorimotor
+3,3 Frontal_Sup_L,26,Motor association-1,0.6757679180887372,Motor association-1,Motor Association
+4,4 Frontal_Sup_R,26,Motor association-1,0.5938511326860841,Motor association-1,Motor Association
+5,5 Frontal_Sup_Orb_L,10,Prefrontal,0.4491525423728814,Prefrontal,Fronto-Parietal Control
+6,6 Frontal_Sup_Orb_R,10,Prefrontal,0.5217391304347826,Prefrontal,Fronto-Parietal Control
+7,7 Frontal_Mid_L,17,Motor association-2,0.603030303030303,Motor association-2,Motor Association
+8,8 Frontal_Mid_R,29,Frontoparietal-1,0.7960042060988434,Frontoparietal-1,Fronto-Parietal Control
+9,9 Frontal_Mid_Orb_L,17,Motor association-2,0.3520408163265306,Motor association-2,Motor Association
+10,10 Frontal_Mid_Orb_R,17,Motor association-2,0.3798882681564245,Motor association-2,Motor Association
+11,11 Frontal_Inf_Oper_L,15,Motor association-3,0.8978494623655914,Motor association-3,Motor Association
+12,12 Frontal_Inf_Oper_R,17,Motor association-2,0.9802631578947368,Motor association-2,Motor Association
+13,13 Frontal_Inf_Tri_L,17,Motor association-2,0.8355932203389831,Motor association-2,Motor Association
+14,14 Frontal_Inf_Tri_R,17,Motor association-2,0.8236559139784946,Motor association-2,Motor Association
+15,15 Frontal_Inf_Orb_L,15,Motor association-3,0.7821229050279329,Motor association-3,Motor Association
+16,16 Frontal_Inf_Orb_R,15,Motor association-3,0.770949720670391,Motor association-3,Motor Association
+17,17 Rolandic_Oper_L,7,Lateral motor,0.8864468864468864,Lateral motor,Primary Sensorimotor
+18,18 Rolandic_Oper_R,7,Lateral motor,0.935897435897436,Lateral motor,Primary Sensorimotor
+19,19 Supp_Motor_Area_L,26,Motor association-1,0.9238845144356956,Motor association-1,Motor Association
+20,20 Supp_Motor_Area_R,26,Motor association-1,0.927007299270073,Motor association-1,Motor Association
+21,21 Olfactory_L,10,Prefrontal,0.7435897435897436,Prefrontal,Fronto-Parietal Control
+22,22 Olfactory_R,10,Prefrontal,0.7840909090909091,Prefrontal,Fronto-Parietal Control
+23,23 Frontal_Sup_Medial_L,10,Prefrontal,0.8323232323232324,Prefrontal,Fronto-Parietal Control
+24,24 Frontal_Sup_Medial_R,10,Prefrontal,0.8543417366946778,Prefrontal,Fronto-Parietal Control
+25,25 Frontal_Med_Orb_L,10,Prefrontal,0.75,Prefrontal,Fronto-Parietal Control
+26,26 Frontal_Med_Orb_R,10,Prefrontal,0.8256880733944955,Prefrontal,Fronto-Parietal Control
+27,27 Rectus_L,10,Prefrontal,0.6338028169014085,Prefrontal,Fronto-Parietal Control
+28,28 Rectus_R,10,Prefrontal,0.7652173913043478,Prefrontal,Fronto-Parietal Control
+29,29 Insula_L,15,Motor association-3,0.8216318785578748,Motor association-3,Motor Association
+30,30 Insula_R,15,Motor association-3,0.8482490272373541,Motor association-3,Motor Association
+31,31 Cingulum_Ant_L,10,Prefrontal,0.8621553884711779,Prefrontal,Fronto-Parietal Control
+32,32 Cingulum_Ant_R,10,Prefrontal,0.9251101321585904,Prefrontal,Fronto-Parietal Control
+33,33 Cingulum_Mid_L,18,Posterior parietal,0.7781885397412199,Posterior parietal,Dorsal Attention
+34,34 Cingulum_Mid_R,18,Posterior parietal,0.8403908794788274,Posterior parietal,Dorsal Attention
+35,35 Cingulum_Post_L,19,Visual association(L),0.9098360655737704,Visual association(L),Dorsal Attention
+36,36 Cingulum_Post_R,3,Sub-Cortical ,0.5,Sub-Cortical ,Dorsal Attention
+37,37 Hippocampus_L,29,Frontoparietal-1,0.6333333333333333,Frontoparietal-1,Subcortical-Limbic
+38,38 Hippocampus_R,20,Visual association(R),0.8695652173913043,Visual association(R),Subcortical-Limbic
+39,39 ParaHippocampal_L,17,Motor association-2,0.8070175438596491,Motor association-2,Subcortical-Limbic
+40,40 ParaHippocampal_R,20,Visual association(R),0.8241206030150754,Visual association(R),Subcortical-Limbic
+41,41 Amygdala_L,29,Frontoparietal-1,0.8275862068965517,Frontoparietal-1,Subcortical-Limbic
+42,42 Amygdala_R,3,Sub-Cortical ,0.4057971014492754,Sub-Cortical ,Subcortical-Limbic
+43,43 Calcarine_L,4,Visual(L),0.7211895910780669,Visual(L),Visual
+44,44 Calcarine_R,27,Visual(R),0.8617021276595744,Visual(R),Visual
+45,45 Cuneus_L,4,Visual(L),0.752112676056338,Visual(L),Visual
+46,46 Cuneus_R,28,Visual association,0.6175438596491228,Visual association,Visual
+47,47 Lingual_L,4,Visual(L),0.6509009009009009,Visual(L),Visual
+48,48 Lingual_R,27,Visual(R),0.6954314720812182,Visual(R),Visual
+49,49 Occipital_Sup_L,19,Visual association(L),0.7239583333333334,Visual association(L),Visual
+50,50 Occipital_Sup_R,20,Visual association(R),0.711340206185567,Visual association(R),Visual
+51,51 Occipital_Mid_L,19,Visual association(L),0.7016029593094945,Visual association(L),Visual
+52,52 Occipital_Mid_R,20,Visual association(R),0.8694852941176471,Visual association(R),Visual
+53,53 Occipital_Inf_L,28,Visual association,0.532051282051282,Visual association,Visual
+54,54 Occipital_Inf_R,20,Visual association(R),0.1951219512195122,Visual association(R),Visual
+55,55 Fusiform_L,4,Visual(L),0.2710280373831775,Visual(L),Visual
+56,56 Fusiform_R,20,Visual association(R),0.865979381443299,Visual association(R),Visual
+57,57 Postcentral_L,7,Lateral motor,0.5904255319148937,Lateral motor,Primary Sensorimotor
+58,58 Postcentral_R,22,Somatosensory,0.8857142857142857,Somatosensory,Primary Sensorimotor
+59,59 Parietal_Sup_L,18,Posterior parietal,0.6090534979423868,Posterior parietal,Dorsal Attention
+60,60 Parietal_Sup_R,18,Posterior parietal,0.4578313253012048,Posterior parietal,Dorsal Attention
+61,61 Parietal_Inf_L,24,Somatosensory,0.7662565905096661,Somatosensory,Primary Sensorimotor
+62,62 Parietal_Inf_R,22,Somatosensory,0.7191283292978208,Somatosensory,Primary Sensorimotor
+63,63 SupraMarginal_L,24,Somatosensory,0.8497409326424871,Somatosensory,Primary Sensorimotor
+64,64 SupraMarginal_R,24,Somatosensory,0.9157894736842104,Somatosensory,Primary Sensorimotor
+65,65 Angular_L,19,Visual association(L),0.7847769028871391,Visual association(L),Visual
+66,66 Angular_R,12,Frontoparietal-2,0.8016806722689076,Frontoparietal-2,Fronto-Parietal Control
+67,67 Precuneus_L,19,Visual association(L),0.6734279918864098,Visual association(L),Visual
+68,68 Precuneus_R,18,Posterior parietal,0.6701631701631702,Posterior parietal,Dorsal Attention
+69,69 Paracentral_Lobule_L,23,Medial motor,0.8027210884353742,Medial motor,Primary Sensorimotor
+70,70 Paracentral_Lobule_R,23,Medial motor,0.6336633663366337,Medial motor,Primary Sensorimotor
+71,71 Caudate_L,25,Sub-Cortical ,0.9925373134328358,Sub-Cortical ,Subcortical-Limbic
+72,72 Caudate_R,25,Sub-Cortical ,1.0,Sub-Cortical ,Subcortical-Limbic
+73,73 Putamen_L,3,Sub-Cortical ,0.9551020408163264,Sub-Cortical ,Subcortical-Limbic
+74,74 Putamen_R,3,Sub-Cortical ,0.9543568464730292,Sub-Cortical ,Subcortical-Limbic
+75,75 Pallidum_L,3,Sub-Cortical ,0.9775280898876404,Sub-Cortical ,Subcortical-Limbic
+76,76 Pallidum_R,3,Sub-Cortical ,0.935483870967742,Sub-Cortical ,Subcortical-Limbic
+77,77 Thalamus_L,3,Sub-Cortical ,0.957816377171216,Sub-Cortical ,Subcortical-Limbic
+78,78 Thalamus_R,3,Sub-Cortical ,0.9434889434889436,Sub-Cortical ,Subcortical-Limbic
+79,79 Heschl_L,29,Frontoparietal-1,0.9701492537313432,Frontoparietal-1,Fronto-Parietal Control
+80,80 Heschl_R,29,Frontoparietal-1,0.972972972972973,Frontoparietal-1,Fronto-Parietal Control
+81,81 Temporal_Sup_L,13,Auditory(L),0.862012987012987,Auditory(L),Auditory
+82,82 Temporal_Sup_R,11,Auditory(R),0.8176638176638177,Auditory(R),Auditory
+83,83 Temporal_Pole_Sup_L,13,Auditory(L),0.6188118811881188,Auditory(L),Auditory
+84,84 Temporal_Pole_Sup_R,11,Auditory(R),0.8245614035087719,Auditory(R),Auditory
+85,85 Temporal_Mid_L,13,Auditory(L),0.8168402777777778,Auditory(L),Auditory
+86,86 Temporal_Mid_R,11,Auditory(R),0.9168053244592346,Auditory(R),Auditory
+87,87 Temporal_Pole_Mid_L,13,Auditory(L),0.1444444444444444,Auditory(L),Auditory
+88,88 Temporal_Pole_Mid_R,11,Auditory(R),0.5619834710743802,Auditory(R),Auditory
+89,89 Temporal_Inf_L,13,Auditory(L),0.6117381489841986,Auditory(L),Auditory
+90,90 Temporal_Inf_R,20,Visual association(R),0.6077844311377245,Visual association(R),Visual

@@ -1,0 +1,21 @@
+﻿Outcome_domain,Rank,Feature,Importance,Feature_type,RSN
+Language,1,ITG_L_IAT,0.0164,single seed,Auditory
+Language,2,SPG_L_SA,0.0160,single seed,Dorsal Attention
+Language,3,SPG_R_SA,0.0158,single seed,Dorsal Attention
+Language,4,SFG_L_CP,0.0152,double seed,Motor Association
+Language,5,ITG_R_OAT,0.0149,single seed,Visual
+Language,6,PAL_R_SA,0.0131,single seed,Subcortical-Limbic
+Language,7,SOG_L_SP,0.0120,double seed,Visual
+Language,8,PreCG_L_CP,0.0119,double seed,Primary Sensorimotor
+Language,9,REC_L_CP,0.0102,double seed,Fronto-Parietal Control
+Language,10,ITG_R_CP,0.0101,double seed,Visual
+Language,11,ITG_R_IAT,0.0092,single seed,Visual
+Language,12,IFGorb_L_CP,0.0092,double seed,Motor Association
+Language,13,IPL_R_SA,0.0085,single seed,Primary Sensorimotor
+Language,14,IOG_L_SP,0.0083,double seed,Visual
+Language,15,STG_R_CP,0.0072,double seed,Auditory
+Language,16,MOG_R_SA,0.0069,single seed,Visual
+Language,17,INS_L_SP,0.0069,double seed,Motor Association
+Language,18,SFGmed_R_CP,0.0066,double seed,Fronto-Parietal Control
+Language,19,SFGmed_R_SA,0.0066,single seed,Fronto-Parietal Control
+Language,20,STG_L_SA,0.0061,single seed,Auditory

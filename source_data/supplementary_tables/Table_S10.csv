@@ -1,0 +1,4 @@
+﻿Cascade measure,Graph-theoretic comparator,ROI- or pair-level analysis unit,ROI- or pair-level r (r²),Across-infant r (r²)
+Adoption time,shortest-path distance,Group-consensus ordered ROI pairs,0.536 (0.287),0.515 (0.266)
+Cooperative speed-up,distance between seeds,Within-infant seed pairs,−0.120 (0.014),−0.469 (0.220)
+Competitiveness,graph-Voronoi territory,Within-infant ROIs,0.647 (0.418),0.366 (0.134)

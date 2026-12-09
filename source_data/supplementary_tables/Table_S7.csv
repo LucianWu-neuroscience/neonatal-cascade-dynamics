@@ -1,0 +1,9 @@
+﻿Structural-network measure,Outward adoption time,Inward adoption time,Spreading ability,Cooperative speed-up,Competitiveness
+Mean degree,−0.907,−0.907,0.271,0.451,−0.347
+Mean strength,−0.487,−0.487,0.419,0.450,−0.248
+Characteristic path length,0.515,0.515,−0.502,−0.469,0.289
+Global efficiency,−0.349,−0.349,0.374,0.321,−0.215
+Mean closeness,−0.480,−0.480,0.459,0.426,−0.247
+Hub strength,−0.256,−0.256,0.162,0.190,−0.079
+Mean betweenness,0.407,0.407,−0.100,−0.201,0.200
+Modularity,0.398,0.398,0.210,0.142,0.027

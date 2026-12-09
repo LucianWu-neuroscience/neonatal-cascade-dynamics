@@ -1,0 +1,17 @@
+﻿,Term,Preterm,Statistic,P value
+Demographics,,,,
+"Sex, females/all (%)",136/289 (47.1%),36/72 (50.0%),0.099ᵇ,0.753
+GA at birth (weeks),40.23 ± 1.14,31.35 ± 3.89,13.058ᵃ,P< 0.001
+PMA at scan (weeks),41.71 ± 1.49,40.00 ± 3.26,3.356ᵃ,P< 0.001
+PND at scan (weeks),1.48 ± 1.32,8.60 ± 5.47,–10.097ᵃ,P< 0.001
+Motion parameters,,,,
+Average intra-volume translation (mm),0.13 ± 0.05,0.13 ± 0.05,0.379ᵃ,0.705
+Average intra-volume rotation (a.u.),0.19 ± 0.09,0.18 ± 0.08,0.842ᵃ,0.400
+Outlier ratio (%),0.24 ± 0.09,0.26 ± 0.09,–1.068ᵃ,0.286
+Follow-up,,,,
+"Sex, females/all (%)",108/213 (50.7%),30/54 (55.6%),0.235ᵇ,0.628
+Uncorrected age at follow-up (months),18.77 ± 1.34,20.57 ± 1.29,–8.344ᵃ,P< 0.001
+Corrected age at follow-up (months),18.83 ± 1.31,18.61 ± 0.85,0.295ᵃ,0.769
+Bayley III – cognitive,100.94 ± 11.11,101.30 ± 13.67,–0.522ᵃ,0.599
+Bayley III – motor,102.38 ± 9.81,98.80 ± 13.40,1.860ᵃ,0.063
+Bayley III – language,98.43 ± 14.67,97.89 ± 17.12,–0.028ᵃ,0.979

@@ -1,0 +1,2 @@
+target,PC1_variance_explained_on_Yz,singular_value_s,p_label_s,p_spatial_s,r_obs,p_label_r,p_spatial_r,corr_type,N_perm,N_boot,random_state,align_PC1_to_metric
+PC1_shared_axis,0.8912542035890444,2699.1991886730925,0.0001999600079984003,0.2575484903019396,0.4191559003573592,0.0001999600079984003,0.017996400719856028,pearson,5000,1000,42,out_time

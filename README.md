@@ -1,6 +1,6 @@
 # Cooperative and competitive cascade dynamics in neonatal structural brain networks
 
-This repository contains custom cascade-simulation code and non-identifiable source data organized for the revised manuscript:
+This repository contains custom cascade-simulation code and non-identifiable source data associated with the manuscript:
 
 **Cooperative and competitive cascade dynamics reveal multiscale maturation of human neonatal structural brain networks**
 
@@ -19,11 +19,14 @@ code/
     threshold_statistic.ipynb
 
 source_data/
-  Fig2/   Cascade propagation source data
-  Fig3/   Final PMA age-association results
-  Fig4/   Term/preterm comparison results
-  Fig5/   Cognitive, language and motor outcome-prediction summaries
-  Fig6/   PLS gene weights and AHBA gene background
+  Fig2/   Group cascade matrices, regional summaries and paired distributions
+  Fig3/   Revised PMA results and fitted curves
+  Fig4/   Regional and global birth-group comparison statistics
+  Fig5/   Feature-importance summaries and reported correlations
+  Fig7/   PC1, PLS1, BrainSMASH, and enrichment and cell-type results
+  manuscript_tables/
+  supplementary_figures/
+  supplementary_tables/
 ```
 
 ## Data availability and privacy
@@ -32,7 +35,7 @@ The original neonatal MRI data were obtained from the Developing Human Connectom
 
 https://data.developingconnectome.org/
 
-Raw dHCP imaging data, individual structural connectivity matrices, identifiable subject information, individual clinical information and local absolute paths are not redistributed in this repository. Original dHCP data must be requested through the official portal under its data-use agreement. The `source_data/` folder contains figure-level results for Fig2–Fig6 of the revised manuscript.
+Raw dHCP imaging data, subject identifiers and subject-level clinical or demographic tables are not redistributed in this repository. Files containing dHCP-style subject identifiers, local computer paths or individual-level metadata were excluded from this public release. The `source_data/` folder contains group-level, ROI-level or feature-summary files intended to support figure-level reproducibility without exposing direct subject identifiers.
 
 Allen Human Brain Atlas resources used for transcriptomic annotation are publicly available from the Allen Brain Map:
 

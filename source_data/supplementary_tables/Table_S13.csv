@@ -1,0 +1,36 @@
+﻿PMA coefficient map,Structural property,Spearman ρ,Spatial P,BH q
+Outward adoption time,Degree,0.187,0.1090,0.1090
+Outward adoption time,Strength,0.315,0.0022,0.0077
+Outward adoption time,Binary mean path distance,-0.233,0.0573,0.0802
+Outward adoption time,mean path distance,-0.396,0.0013,0.0077
+Outward adoption time,Binary closeness,0.213,0.0748,0.0873
+Outward adoption time,closeness,0.332,0.0044,0.0103
+Outward adoption time,Hub frequency,0.231,0.0226,0.0395
+Inward adoption time,Degree,0.272,0.0182,0.0182
+Inward adoption time,Strength,0.364,0.0007,0.0024
+Inward adoption time,Binary mean path distance,-0.313,0.0074,0.0104
+Inward adoption time,mean path distance,-0.427,0.0005,0.0024
+Inward adoption time,Binary closeness,0.296,0.0105,0.0122
+Inward adoption time,closeness,0.366,0.0015,0.0035
+Inward adoption time,Hub frequency,0.284,0.0048,0.0084
+Spreading ability,Degree,-0.055,0.6471,0.6471
+Spreading ability,Strength,-0.246,0.0301,0.0702
+Spreading ability,Binary mean path distance,0.102,0.4434,0.6207
+Spreading ability,mean path distance,0.347,0.0066,0.0462
+Spreading ability,Binary closeness,-0.076,0.5592,0.6471
+Spreading ability,closeness,-0.279,0.0202,0.0702
+Spreading ability,Hub frequency,-0.149,0.1444,0.2527
+Cooperative speed-up,Degree,0.003,0.9799,0.9799
+Cooperative speed-up,Strength,-0.288,0.0114,0.0266
+Cooperative speed-up,Binary mean path distance,0.050,0.6735,0.9429
+Cooperative speed-up,mean path distance,0.406,0.0029,0.0203
+Cooperative speed-up,Binary closeness,-0.024,0.8408,0.9799
+Cooperative speed-up,closeness,-0.343,0.0087,0.0266
+Cooperative speed-up,Hub frequency,-0.207,0.0618,0.1081
+Competitiveness,Degree,-0.009,0.9388,0.9388
+Competitiveness,Strength,-0.188,0.0713,0.2093
+Competitiveness,Binary mean path distance,0.054,0.6506,0.9083
+Competitiveness,mean path distance,0.285,0.0298,0.2086
+Competitiveness,Binary closeness,-0.032,0.7785,0.9083
+Competitiveness,closeness,-0.217,0.0897,0.2093
+Competitiveness,Hub frequency,-0.106,0.3224,0.5641

@@ -1,0 +1,21 @@
+﻿Outcome_domain,Rank,Feature,Importance,Feature_type,RSN
+Cognitive,1,CgCmid_L_CP,0.0235,double seed,Dorsal Attention
+Cognitive,2,SFG_L_SA,0.0229,single seed,Motor Association
+Cognitive,3,SOG_L_SP,0.0208,double seed,Visual
+Cognitive,4,OFCmed_R_SP,0.0158,double seed,Fronto-Parietal Control
+Cognitive,5,OLF_R_CP,0.0138,double seed,Fronto-Parietal Control
+Cognitive,6,SFG_L_CP,0.0123,double seed,Motor Association
+Cognitive,7,REC_R_SA,0.0093,single seed,Fronto-Parietal Control
+Cognitive,8,TPOsup_L_SA,0.0081,single seed,Auditory
+Cognitive,9,SFGmed_R_CP,0.0079,double seed,Fronto-Parietal Control
+Cognitive,10,PAL_L_SA,0.0077,single seed,Subcortical-Limbic
+Cognitive,11,PoCG_L_SP,0.0077,double seed,Primary Sensorimotor
+Cognitive,12,OLF_R_OAT,0.0076,single seed,Fronto-Parietal Control
+Cognitive,13,SMG_R_SA,0.0071,single seed,Primary Sensorimotor
+Cognitive,14,OLF_R_SA,0.0068,single seed,Fronto-Parietal Control
+Cognitive,15,TPOsup_L_SP,0.0066,double seed,Auditory
+Cognitive,16,SPG_L_CP,0.0066,double seed,Dorsal Attention
+Cognitive,17,THA_R_CP,0.0059,double seed,Subcortical-Limbic
+Cognitive,18,STG_L_SP,0.0059,double seed,Auditory
+Cognitive,19,ROL_R_OAT,0.0055,single seed,Primary Sensorimotor
+Cognitive,20,ITG_L_SP,0.0054,double seed,Auditory

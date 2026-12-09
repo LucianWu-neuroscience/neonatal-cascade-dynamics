@@ -1,0 +1,21 @@
+﻿Outcome_domain,Rank,Feature,Importance,Feature_type,RSN
+Motor,1,SFG_L_SA,0.0228,single seed,Motor Association
+Motor,2,SMG_R_SA,0.0165,single seed,Primary Sensorimotor
+Motor,3,THA_R_OAT,0.0164,single seed,Subcortical-Limbic
+Motor,4,PreCG_L_SA,0.0162,single seed,Primary Sensorimotor
+Motor,5,PCL_L_OAT,0.0154,single seed,Primary Sensorimotor
+Motor,6,SFGorb_R_SP,0.0117,double seed,Fronto-Parietal Control
+Motor,7,PAL_R_SA,0.0097,single seed,Subcortical-Limbic
+Motor,8,SPG_L_SA,0.0085,single seed,Dorsal Attention
+Motor,9,SOG_R_SP,0.0084,double seed,Visual
+Motor,10,PHG_R_OAT,0.0083,single seed,Subcortical-Limbic
+Motor,11,OFCmed_R_SP,0.0080,double seed,Fronto-Parietal Control
+Motor,12,THA_R_IAT,0.0075,single seed,Subcortical-Limbic
+Motor,13,IFGorb_R_SP,0.0074,double seed,Motor Association
+Motor,14,THA_L_SA,0.0071,single seed,Subcortical-Limbic
+Motor,15,SFGmed_L_SA,0.0069,single seed,Fronto-Parietal Control
+Motor,16,IOG_L_SP,0.0066,double seed,Visual
+Motor,17,REC_L_SA,0.0066,single seed,Fronto-Parietal Control
+Motor,18,CgCmid_R_SA,0.0065,single seed,Dorsal Attention
+Motor,19,PCL_L_IAT,0.0064,single seed,Primary Sensorimotor
+Motor,20,TPOmid_L_SP,0.0064,double seed,Auditory

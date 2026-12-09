@@ -1,0 +1,14 @@
+﻿Metric,Region,t_value,Permutation_P,Bonferroni_corrected_P
+Competitiveness,Frontal_Inf_Tri_L,-3.832,0.0001,0.0090
+Competitiveness,Fusiform_L,3.918,0.0002,0.0180
+Competitiveness,Lingual_L,3.767,0.0002,0.0180
+Competitiveness,Olfactory_L,3.768,0.0005,0.0450
+Competitiveness,Olfactory_R,4.746,0.0002,0.0180
+Competitiveness,Pallidum_R,-4.939,0.0001,0.0090
+Competitiveness,ParaHippocampal_L,4.928,0.0001,0.0090
+Competitiveness,Putamen_R,-4.339,0.0001,0.0090
+Competitiveness,Temporal_Sup_L,-3.661,0.0003,0.0270
+Speed-up,Frontal_Inf_Tri_L,-3.668,0.0004,0.0360
+Speed-up,Frontal_Sup_Medial_R,-4.211,0.0002,0.0180
+Speed-up,Pallidum_R,-5.510,0.0001,0.0090
+Speed-up,Fusiform_L,3.598,0.0003,0.0270

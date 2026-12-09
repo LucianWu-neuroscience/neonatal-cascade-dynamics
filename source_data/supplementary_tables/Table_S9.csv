@@ -1,0 +1,9 @@
+﻿Nodal graph measure,Out-adoption time,In-adoption time,Spreading ability,Cooperative speed-up,Competitiveness
+Degree,−0.895,−0.871,0.480,0.436,0.916
+Strength,−0.633,−0.501,0.781,0.538,0.667
+mean shortest-path distance,0.584,0.541,−0.547,−0.461,−0.528
+nodal efficiency,−0.594,−0.475,0.765,0.580,0.608
+closeness,−0.657,−0.561,0.714,0.583,0.657
+betweenness,−0.406,−0.297,0.557,0.304,0.447
+graph-Voronoi territory,−0.627,−0.526,0.703,0.584,0.647
+Hub status,−0.380,−0.272,0.535,0.315,0.417
